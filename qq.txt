@@ -1,0 +1,17 @@
+What is the capital of France?,Paris
+Which planet is known as the Red Planet?,Mars
+Who developed Python?,Guido van Rossum
+What is 5 + 7?,12
+which is our galaxy?,Milky way
+who discovered black hole?,Stephen hawking
+Full form of NASA?,national aeronautics and space administartion
+who is the chairman of ISRO in year 2024?,K.shivan
+who is the fastest runner in the world?,Usain Bolt
+who is the longest runner?,Mo Farah
+who won the gold medal in olympics for India?,Abhinav Bindra
+which is the largest bird?,Ostrich
+state-Karnataka and capital?,Bengaluru
+
+
+
+
